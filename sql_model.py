@@ -44,4 +44,6 @@ class Pairing(Base):
     player: Mapped[str]
     opponent: Mapped[str]
 
-Base.metadata.create_all(bind=ENGINE)
+if __name__ == "__main__":
+    Base.metadata.drop_all(bind=ENGINE)
+    Base.metadata.create_all(bind=ENGINE)
