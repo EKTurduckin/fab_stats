@@ -1,13 +1,20 @@
-from sqlalchemy import create_engine, Table, Column, MetaData, String, Integer, JSON, Date
-from sqlalchemy.orm import Session, DeclarativeBase, Mapped, mapped_column
+from sqlalchemy import create_engine, Table, Column, MetaData, String, Integer, JSON, Date, inspect
+from sqlalchemy.orm import Session, DeclarativeBase, Mapped, mapped_column, relationship
 
 ENGINE = create_engine("postgresql://emry:271061@localhost/fab_stats")
-# Event – Name, URL, Swiss Rounds, Date, Tier, Cash At, HTML Docs (Results & Standing), Format
-# Player – Name, Hero, Event, W:L Record, Standing
-# Pairing – Player, Opponent, Event, Round, Table, Seat
 
 class Base(DeclarativeBase):
-    pass
+    def __repr__(self) -> str:
+        cls = self.__class__.__name__
+        mapper = inspect(self.__class__)
+        attrs = []
+        for column in mapper.columns:
+            name = column.key
+            value = getattr(self, name)
+            attrs.append(f"{name}={value!r}")
+
+        return f"{cls}({", ".join(attrs)})"
+    
 
 class Event(Base):
     __tablename__ = "event"
@@ -27,9 +34,10 @@ class Player(Base):
 
     # Not a real primary key since I don't have a good way to actually make IDs based only off name data provided
     # but it's as close as I'm going to get. Have a more unique name 4head.
-    player_name = mapped_column(String, primary_key=True)
-    event_url = mapped_column(String, primary_key=True)
-    hero = mapped_column(String, primary_key=True)
+    player_event_id = mapped_column(Integer, primary_key=True, autoincrement=True)
+    player_name = mapped_column(String)
+    event_url = mapped_column(String)
+    hero = mapped_column(String)
 
     wl_record = mapped_column(JSON)
     standing = mapped_column(JSON)
@@ -42,8 +50,8 @@ class Pairing(Base):
     table = mapped_column(Integer, primary_key=True)
     seat = mapped_column(Integer, primary_key=True)
     player: Mapped[str]
-    opponent: Mapped[str]
+    winner: Mapped[int]
+    hero: Mapped[str]
 
 if __name__ == "__main__":
-    Base.metadata.drop_all(bind=ENGINE)
     Base.metadata.create_all(bind=ENGINE)
