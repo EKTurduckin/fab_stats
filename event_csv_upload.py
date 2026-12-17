@@ -4,7 +4,7 @@ from sql_model import Event, ENGINE
 
 def upload_event_csv(event_file) -> None:
     def import_event_csv() -> dict:
-        with open(event_file) as file:
+        with open(event_file, encoding="utf-8") as file:
             event_csv = [line for line in csv.reader(file)]
 
             header_row = [line for line in event_csv[0]]
