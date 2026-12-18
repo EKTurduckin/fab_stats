@@ -1,2 +1,66 @@
-standing_page_html,result_page_html,payout_standing,event_name,event_url,event_date,event_tier,swiss_rounds,format
-,,16,Sunday Showdown: Mexico City,showdown-mexico,2026-10-25,2,6,Silver Age
+payout_standing,event_name,event_url,event_date,event_tier,swiss_rounds,format
+16,Battle Hardened: Seattle,calling-seattle-battle-hardened-silver-age-9-am-1214,12/14/2025,2,8,Silver Age
+16,Battle Hardened: Hong Kong,battle-hardened-hong-kong-2025,12/21/2025,2,6,Silver Age
+16,Battle Hardened: Akihabara,sunday-900-battle-hardened,1/11/2026,2,6,Silver Age
+16,Battle Hardened: Columbus,battle-hardened-columbus,1/18/2026,2,7,Silver Age
+32,Calling: London,calling-london,2/6/2026,3,14,Silver Age
+16,Sunday Showdown: London,sunday-showdown-london,2/8/2026,2,9,Silver Age
+16,Sunday Showdown: San Diego,sunday-9am-showdown,2/15/2026,2,7,Silver Age
+16,Sunday Showdown: Toulouse,showdown-toulouse,3/8/2026,2,8,Silver Age
+16,Sunday Showdown: Brisbane,sunday-showdown,3/15/2026,2,7,Silver Age
+16,Sunday Showdown: Memphis,sunday-showdown-memphis,3/22/2026,2,8,Silver Age
+16,Sunday Showdown: Yokohama,sunday-showdown-yokohama,4/12/2026,2,10,Silver Age
+16,Sunday Showdown: Rotterdam,showdown-rotterdam,4/26/2026,2,8,Silver Age
+16,Sunday Showdown: Jakarta,sunday-showdown-jakarta,5/10/2026,2,7,Silver Age
+16,Sunday Showdown Sao Paulo,sunday-showdown-sao-paulo-2026,5/17/2026,2,7,Silver Age
+16,Sunday Showdown: Prague,showdown-prague,5/24/2026,2,8,Silver Age
+16,Sunday Showdown Auckland Auckland,sunday-showdown-auckland-2026,6/7/2026,2,6,Silver Age
+16,Sunday Showdown: Minneapolis,sunday-showdown-minneapolis,6/14/2026,2,9,Silver Age
+16,Sunday Showdown: Shinjuku,sunday-showdown-shinjuku,7/12/2026,2,7,Silver Age
+16,Sunday Showdown: Las Vegas,sunday-showdown-las-vegas,7/19/2026,2,10,Silver Age
+16,Sunday Showdown: Edinburgh,showdown-edinburgh,7/26/2026,2,7,Silver Age
+16,Sunday Showdown: Bangkok,sunday-showdown-silver-age,8/9/2026,2,6,Silver Age
+16,Sunday Showdown: Hamburg,showdown-hamburg,8/23/2026,2,8,Silver Age
+16,Sunday Showdown: Kansas City,sunday-showdown-kansas-city,8/30/2026,2,8,Silver Age
+16,Sunday Showdown: Bilbao,showdown-bilbao,9/27/2026,2,7,Silver Age
+16,Sunday Showdown: Atlanta,sunday-showdown-atlanta,10/4/2026,2,8,Silver Age
+16,Sunday Showdown: Paris,showdown-paris,11/8/2026,2,10,Silver Age
+16,Showdown Sydney 2026 Sydney,showdown-sydney-2026,11/15/2026,2,7,Silver Age
+16,Sunday Showdown: Shenzhen,showdown-shenzhen,11/29/2026,2,7,Silver Age
+16,Battle Hardened: Atlanta,sat-0900-battle-hardened-cc-scg-con-atlanta,1/9/2026,2,7,Classic Constructed
+16,Sunday Showdown: Wakefield,sunday-showdown-silver-age-1,12/13/2026,2,7,Silver Age
+32,Calling: Akihabara,saturday-900-the-calling-classic-constructed-2,1/9/2026,3,12,Classic Constructed
+16,Battle Hardened: Gdansk,battle-hardened-gda%C5%84sk,1/9/2026,2,7,Classic Constructed
+32,Calling: Columbus,calling-columbus,1/16/2026,3,12,Classic Constructed
+16,Battle Hardened: Portland,sat-0900-battle-hardened-cc-scg-con-portland-2,1/23/2026,2,6,Classic Constructed
+16,Battle Hardened: Charleroi,battle-hardened-ludotrotter-charleroi,1/23/2026,2,7,Classic Constructed
+16,Battle Hardened: Rio de Janeiro,cards-of-paradise-battle-hardened-rio-de-janeiro,1/30/2026,2,7,Classic Constructed
+16,Battle Hardened: Bangkok,battle-hardened-bangkok-2026,1/30/2026,2,6,Classic Constructed
+32,Calling: Montréal,calling-montr%C3%A9al-2026,2/27/2026,3,12,Classic Constructed
+32,Calling: Toulouse,calling-toulouse,3/6/2026,3,12,Classic Constructed
+32,Calling: Brisbane,calling-brisbane,3/13/2026,3,11,Classic Constructed
+32,Calling: Memphis,calling-memphis,3/20/2026,3,12,Classic Constructed
+64,Pro Tour: Yokohama,pro-tour-yokohama,4/9/2026,4,15,Classic Constructed
+32,Calling: Yokohama,calling-yokohama,4/10/2026,3,14,Classic Constructed
+32,Calling: Rotterdam,calling-rotterdam,4/24/2026,3,12,Classic Constructed
+32,Calling: Jakarta,calling-jakarta,5/8/2026,3,11,Classic Constructed
+32,Calling: Sao Paulo,calling-sao-paulo-2026,5/15/2026,3,12,Classic Constructed
+64,United States National Championship 2026,us-national-championship,6/12/2026,4,15,Classic Constructed
+32,Calling: Shinjuku,calling-shinjuku,7/10/2026,3,12,Classic Constructed
+64,Pro Tour: Las Vegas,pro-tour-las-vegas,7/16/2026,4,15,Classic Constructed
+32,Calling: Las Vegas,calling-las-vegas,7/17/2026,3,13,Classic Constructed
+32,Calling: Edinburgh,calling-edinburgh,7/24/2026,3,11,Classic Constructed
+32,Calling: Bangkok,the-calling-bangkok-silver-age,8/7/2026,3,11,Silver Age
+16,Sunday Showdown: Bangkok,sunday-showdown-silver-age/,8/8/2026,2,6,Silver Age
+32,Calling: Hamburg,calling-hamburg-2,8/21/2026,3,13,Classic Constructed
+32,Calling: Kansas City,calling-kansas-city,8/28/2026,3,12,Classic Constructed
+32,Calling: Bilbao,calling-bilbao,9/25/2026,3,11,Classic Constructed
+32,Calling: Atlanta,100th-calling-atlanta,10/2/2026,3,13,Classic Constructed
+32,Calling: Kyoto,calling-kyoto,10/16/2026,3,12,Classic Constructed
+32,Calling: Mexico City,calling-mexico-city,10/23/2026,3,11,Classic Constructed
+32,Calling: Sydney,calling-sydney-2026,11/13/2026,3,11,Classic Constructed
+32,Calling: Shenzhen,calling-shenzhen,11/27/2026,3,12,Classic Constructed
+16,Friday 5K: Shenzhen,friday-5k-classic-constructed/,11/27/2026,2,8,Classic Constructed
+16,Sunday Showdown: Kyoto,??????????/,10/18/2026,2,7,Silver Age
+16,Sunday Showdown: Mexico City,showdown-mexico,10/25/2026,2,6,Silver Age
+32,Calling: San Diego,calling-san-diego-2026-silver-age,2/13/2026,3,11,Silver Age

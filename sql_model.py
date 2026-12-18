@@ -1,4 +1,4 @@
-from sqlalchemy import create_engine, Table, Column, MetaData, String, Integer, JSON, Date, inspect
+from sqlalchemy import create_engine, Table, Column, MetaData, String, Integer, JSON, Date, inspect, UUID
 from sqlalchemy.orm import Session, DeclarativeBase, Mapped, mapped_column, relationship
 
 ENGINE = create_engine("postgresql://emry:271061@localhost/fab_stats")
@@ -19,6 +19,7 @@ class Base(DeclarativeBase):
 class Event(Base):
     __tablename__ = "event"
 
+    # Uncomment both html columns after CSV upload
     standing_page_html = mapped_column(String, nullable=True)
     result_page_html = mapped_column(String, nullable=True)
     payout_standing: Mapped[int]
@@ -34,7 +35,7 @@ class Player(Base):
 
     # Not a real primary key since I don't have a good way to actually make IDs based only off name data provided
     # but it's as close as I'm going to get. Have a more unique name 4head.
-    player_event_id = mapped_column(Integer, primary_key=True, autoincrement=True)
+    player_event_id = mapped_column(UUID, primary_key=True)
     player_name = mapped_column(String)
     event_url = mapped_column(String)
     hero = mapped_column(String)
