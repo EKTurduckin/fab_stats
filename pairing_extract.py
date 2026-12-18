@@ -5,7 +5,8 @@ from sqlalchemy import select, text, exists, and_
 from sql_model import *
 
 def extract_post_record() -> None:
-
+    """Extracts the records from the pairing result pages and stores them on SQL table.
+    Will skip events with uploads already completed"""
     def create_record(players: ResultSet, event_record: Event, round: int, seat: int) -> list[dict]:
         output = []
         for table, cell in enumerate(players):

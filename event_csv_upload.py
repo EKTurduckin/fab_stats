@@ -3,6 +3,10 @@ from sqlalchemy.orm import Session
 from sql_model import Event, ENGINE
 
 def upload_event_csv(event_file) -> None:
+    """Saves the data from an 'event.csv' file to SQL.
+    Fields should be: standing_page_html, result_page_html, payout_standing, event_name ,event_url, event_date, event_tier, swiss_rounds, format
+    Just leave standing_page_html, result_page_html blank. Need to update to remove those as the field.
+    """
     def import_event_csv() -> dict:
         with open(event_file, encoding="utf-8") as file:
             event_csv = [line for line in csv.reader(file)]
